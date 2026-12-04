@@ -25,6 +25,4 @@
   <img align="right" alt="" width="700" height="270" style="border-radius:20px;" src="https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif"><br>
 </div>
 
- ![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=devlayersage&show_icons=true&bg_color=00000000&card_width=700)
-
 
