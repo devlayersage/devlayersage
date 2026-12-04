@@ -9,7 +9,6 @@
   <img align="center" alt="Rafa-CSS" height="40" width="40" src="https://skillicons.dev/icons?i=vscode">
   <img align="center" alt="Rafa-CSS" height="40" width="40" src="https://skillicons.dev/icons?i=pycharm">
   <img align="center" alt="Rafa-CSS" height="40" width="40" src="https://skillicons.dev/icons?i=gamemakerstudio">
-  <img align="center" alt="" height="40" width="40" src="https://skillicons.dev/icons?i=aws"><br>
 </div>
 <hr>
 <div style="display: inline_block"><br>
